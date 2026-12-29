@@ -1,0 +1,8 @@
+﻿case_id,description,map_size,start,goal,expected_reachable,optimal_cost,w_astar_cost,all_exact_match
+TC-01,8×8 全自由空旷栅格,8x8,"(0, 0)","(7, 7)",True,9.8995,9.8995,True
+TC-02,5×5 反对角障碍墙（严禁穿角应不可达）,5x5,"(0, 0)","(4, 4)",False,INF,INF,True
+TC-03,5×5 U形墙绕行与防穿角验证,5x5,"(0, 0)","(4, 4)",True,8.0,8.0,True
+TC-04,6×6 起终点重合边界,6x6,"(3, 3)","(3, 3)",True,0.0,0.0,True
+TC-05,6×6 终点被障碍占据边界,6x6,"(0, 0)","(5, 5)",False,INF,INF,True
+TC-06,10×10 三折蛇形窄走廊,10x10,"(0, 0)","(9, 0)",True,43.2426,43.2426,True
+TC-07,32×32 随机障碍(25%)跨图测试,32x32,"(2, 3)","(31, 18)",True,37.5563,37.5563,True

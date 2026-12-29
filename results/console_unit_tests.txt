@@ -1,0 +1,29 @@
+=== 1. 功能正确性与边界安全单元测试 ===
+[PASS] TC-01 | 8×8 全自由空旷栅格 | 基准=9.899
+       Naive-Dijkstra=可达(9.90) | Heap-Dijkstra=可达(9.90) | A*=可达(9.90)
+       Bidirectional-A*=可达(9.90) | JPS=可达(9.90) | WA*(1.5)=可达(9.90)
+[PASS] TC-02 | 5×5 反对角障碍墙（严禁穿角应不可达） | 基准=不可达(INF)
+       Naive-Dijkstra=不可达 | Heap-Dijkstra=不可达 | A*=不可达
+       Bidirectional-A*=不可达 | JPS=不可达 | WA*(1.5)=不可达
+[PASS] TC-03 | 5×5 U形墙绕行与防穿角验证 | 基准=8.000
+       Naive-Dijkstra=可达(8.00) | Heap-Dijkstra=可达(8.00) | A*=可达(8.00)
+       Bidirectional-A*=可达(8.00) | JPS=可达(8.00) | WA*(1.5)=可达(8.00)
+[PASS] TC-04 | 6×6 起终点重合边界 | 基准=0.000
+       Naive-Dijkstra=可达(0.00) | Heap-Dijkstra=可达(0.00) | A*=可达(0.00)
+       Bidirectional-A*=可达(0.00) | JPS=可达(0.00) | WA*(1.5)=可达(0.00)
+[PASS] TC-05 | 6×6 终点被障碍占据边界 | 基准=不可达(INF)
+       Naive-Dijkstra=不可达 | Heap-Dijkstra=不可达 | A*=不可达
+       Bidirectional-A*=不可达 | JPS=不可达 | WA*(1.5)=不可达
+[PASS] TC-06 | 10×10 三折蛇形窄走廊 | 基准=43.243
+       Naive-Dijkstra=可达(43.24) | Heap-Dijkstra=可达(43.24) | A*=可达(43.24)
+       Bidirectional-A*=可达(43.24) | JPS=可达(43.24) | WA*(1.5)=可达(43.24)
+[PASS] TC-07 | 32×32 随机障碍(25%)跨图测试 | 基准=37.556
+       Naive-Dijkstra=可达(37.56) | Heap-Dijkstra=可达(37.56) | A*=可达(37.56)
+       Bidirectional-A*=可达(37.56) | JPS=可达(37.56) | WA*(1.5)=可达(37.56)
+
+=== 2. 200 组四类场景随机交叉最优性压力测试 ===
+[PASS] 场景 Random-20%: 50/50 组查询全部严格一致
+[PASS] 场景 Room      : 50/50 组查询全部严格一致
+[PASS] 场景 City      : 50/50 组查询全部严格一致
+[PASS] 场景 Maze      : 50/50 组查询全部严格一致
+交叉压力测试汇总: 通过 200/200 组, 精确算法最大绝对误差 = 4.26e-14, Weighted-A*(1.5) 最大次优比 = 1.1523 (理论上限 1.5000)
